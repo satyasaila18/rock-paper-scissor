@@ -98,8 +98,8 @@ Computer chose: Scissors
 
 **Satya Saila**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://www.linkedin.com/in/satya-saila
+- GitHub: https://github.com/satyasaila18
+- LinkedIn: https://www.linkedin.com/in/satya18
 
 ## ⭐ Support
 

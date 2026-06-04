@@ -99,7 +99,7 @@ Computer chose: Scissors
 **Satya Saila**
 
 - GitHub: https://github.com/satyasaila18
-- LinkedIn: https://www.linkedin.com/in/satya18
+- LinkedIn: https://www.linkedin.com/in/satyasaila18
 
 ## ⭐ Support
 
